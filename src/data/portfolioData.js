@@ -154,9 +154,9 @@ export const portfolioData = {
         "GitHub",
         "GitLab",
         "DevOps Fundamentals",
-        "Linux/Termux",
+
         "OWASP Basics",
-        "Network Reconnaissance (Nmap, Whois)",
+
       ],
     },
   ],
