@@ -190,7 +190,7 @@ export const portfolioData = {
         pipeline: [
           "Audio / Transcript Input",
           "STT Processing & Chunking",
-          "Sentence Transformers Embeddings",
+
           "ChromaDB Vector Index",
           "RAG Context Prompting",
           "Text & TTS Voice Output",
