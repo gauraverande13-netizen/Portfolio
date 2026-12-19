@@ -174,7 +174,7 @@ export const portfolioData = {
         "Python",
         "FastAPI",
         "ChromaDB",
-        "Sentence Transformers",
+
         "STT/TTS",
         "RAG",
       ],
