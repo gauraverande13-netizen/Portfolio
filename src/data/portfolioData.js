@@ -105,7 +105,7 @@ export const portfolioData = {
         "LangChain",
         "RAG (Retrieval-Augmented Generation)",
         "ChromaDB",
-        "Sentence Transformers",
+
         "STT & TTS (Voice Intelligence)",
         "Gemini API",
         "OpenAI API",
